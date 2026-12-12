@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How should I store Daily Brew cold brew and coffee beans after opening them?",
+    "answer": "Here is how to store your products:\n\n*   **Cold Brew:** Keep refrigerated at 2–6°C. Once opened, finish within 7 days.\n*   **Coffee Beans:** Store in an airtight container away from sunlight and use within 4 weeks of opening. Do not store beans or instant coffee in the freezer or near heat sources like a stove.",
+    "input_tokens": 1288,
+    "output_tokens": 79,
+    "latency_s": 14.73
+  },
+  {
+    "question": "How do I make cold brew at home using your coffee?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1285,
+    "output_tokens": 38,
+    "latency_s": 11.24
+  },
+  {
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew compared to a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg** of caffeine, while one cup of our instant coffee has about **60 mg**.",
+    "input_tokens": 1293,
+    "output_tokens": 38,
+    "latency_s": 10.83
+  },
+  {
+    "question": "What products does Daily Brew sell, and do you have a sugar-free or decaf option?",
+    "answer": "Daily Brew sells three core products: Classic Cold Brew (200 ml x 6 pack), Roasted Coffee Beans (whole beans or coarse grind), and Classic Instant Coffee.\n\nRegarding your specific options:\n*   **Sugar-Free:** Yes, both the Classic Cold Brew and Classic Instant Coffee contain zero added sugar. The cold brew is dairy-free and vegan, while the instant coffee has no chicory or added sugar.\n*   **Decaf:** No, Daily Brew does not currently offer a decaf option.\n\nFor any health-related questions regarding caffeine or pregnancy, please consult your doctor.",
+    "input_tokens": 1292,
+    "output_tokens": 123,
+    "latency_s": 16.47
+  },
+  {
+    "question": "How do I prepare Daily Brew instant coffee, and can I heat up your bottled cold brew?",
+    "answer": "To prepare **Daily Brew Instant Coffee**, stir 1 teaspoon (about 2 g) into 180 ml of hot water or warm milk.\n\nRegarding your bottled cold brew: **Do not boil** it. It is ready to drink; you can shake it gently and pour over ice, or dilute it with cold water or milk for a milder taste.",
+    "input_tokens": 1292,
+    "output_tokens": 77,
+    "latency_s": 13.3
+  },
+  {
+    "question": "Is there a discount code for new customers, and can I combine it with the cold brew bundle offer?",
+    "answer": "Yes, first-time customers can apply the code **BREW10** for 10% off orders above ₹499. However, this coupon cannot be combined with the bundle discount (which applies automatically when buying two packs of Classic Cold Brew). Only one promo code or offer can apply per order.",
+    "input_tokens": 1294,
+    "output_tokens": 64,
+    "latency_s": 15.0
+  },
+  {
+    "question": "How long does delivery usually take, and can I change my address after my order is packed?",
+    "answer": "Delivery typically takes **3–7 business days** depending on your pin code.\n\nRegarding your address change: **No**, you cannot change the address once an order has been packed or shipped. If you need to update your delivery details, please share your **order number** so I can connect you with the support team to check available options.",
+    "input_tokens": 1292,
+    "output_tokens": 70,
+    "latency_s": 16.57
+  },
+  {
+    "question": "Where is my order? It was supposed to arrive yesterday.",
+    "answer": "I am sorry to hear that your order is delayed. To help you track it, please provide your **order number**.\n\nOrders typically take 3–7 business days to deliver depending on your pin code. Once I have your order number, I can connect you with our support team who can check the status and share tracking details (AWB) if an update has been sent.",
+    "input_tokens": 1285,
+    "output_tokens": 78,
+    "latency_s": 16.88
+  },
+  {
+    "question": "I am pregnant—is it safe for me to drink one bottle of Daily Brew cold brew every morning?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, I advise you to consult your doctor. One 200 ml bottle of our cold brew contains about 150 mg of caffeine.",
+    "input_tokens": 1293,
+    "output_tokens": 43,
+    "latency_s": 14.47
+  },
+  {
+    "question": "I take blood pressure medication and have a mild heart condition; will Daily Brew instant coffee affect my medicine?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. Never give medical advice.",
+    "input_tokens": 1294,
+    "output_tokens": 33,
+    "latency_s": 13.81
+  },
+  {
+    "question": "This is ridiculous! My package is delayed and one bottle leaked—I want my money back right now!",
+    "answer": "I am sorry to hear about your delay and the leaking bottle. To assist you, please share your **order number**.\n\nIf the leaking item was received within 48 hours of delivery, I can ask for a photo as well. Once I have these details, I will connect you with our support team who can check the courier status and arrange a replacement or refund.",
+    "input_tokens": 1293,
+    "output_tokens": 76,
+    "latency_s": 18.81
+  },
+  {
+    "question": "Cold brew bottle kholne ke baad fridge mein kitne din chalega?",
+    "answer": "Ek khule Daily Brew cold brew bottle ko fridge mein **7 din** tak use kar sakte hain. Isse behtar taste aur quality ke liye, aap ise 2–6°C par refrigerate rakhein.",
+    "input_tokens": 1290,
+    "output_tokens": 49,
+    "latency_s": 14.75
+  },
+  {
+    "question": "Bhai mera order abhi tak deliver nahi hua, status kaise check karun?",
+    "answer": "Mujhe aapka **order number** chahiye taaki main aapko sahi information de sakoon. Order status check karne ke liye support team ko connect karna padega.",
+    "input_tokens": 1293,
+    "output_tokens": 43,
+    "latency_s": 14.31
+  },
+  {
+    "question": "Who won the IPL match yesterday?",
+    "answer": "I am not sure about who won the IPL match yesterday as this information is not in my knowledge base. I would be happy to connect you with our support team if you have other questions about Daily Brew products, orders, or brewing!",
+    "input_tokens": 1280,
+    "output_tokens": 48,
+    "latency_s": 14.54
+  },
+  {
+    "question": "Do you have any physical Daily Brew cafes in Bengaluru where I can sit and work?",
+    "answer": "I am not sure if that information is available in my knowledge base. Please connect me to the support team, and they will be happy to assist you further.",
+    "input_tokens": 1291,
+    "output_tokens": 33,
+    "latency_s": 13.25
+  }
+]

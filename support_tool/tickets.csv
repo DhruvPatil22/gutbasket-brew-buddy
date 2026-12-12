@@ -1,0 +1,31 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,"where is my order??",open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500022,2026-11-26T14:00:00,whatsapp,App says delivered but I didn't receive it,open
+T504,9876500044,2026-11-25T10:00:00,email,Order DB20002 stuck in transit for over a week,open
+T505,9876500044,2026-11-27T09:30:00,whatsapp,Still waiting on tracking update for DB20002,open
+T506,9876500055,2026-11-28T15:00:00,whatsapp,When will my instant coffee arrive?,open
+T507,9876500055,2026-11-28T18:20:00,chat,Can you share AWB for my order?,open
+T508,9876500066,2026-11-12T10:00:00,email,Refund for returned DB20004,closed
+T509,9876500066,2026-11-29T09:00:00,whatsapp,Has my new beans order shipped yet?,open
+T510,9876510138,2026-11-08T13:39:00,chat,Marked delivered but package is missing (DB20355),closed
+T511,9876510343,2026-11-26T20:38:00,chat,Where is my shipment? Tracking hasn't moved (DB20397),open
+T512,9876510016,2026-11-23T09:33:00,email,"Received parcel, had a question about invoice (DB20592)",open
+T513,9876510364,2026-11-22T08:02:00,chat,Marked delivered but package is missing (DB20343),closed
+T514,9876510315,2026-11-05T03:44:00,chat,Marked delivered but package is missing (DB20147),open
+T515,9876510131,2026-11-27T17:42:00,chat,Why was my order returned to seller? (DB20322),open
+T516,9876510006,2026-11-15T09:59:00,whatsapp,"Order placed two days ago, when will it ship? (DB20936)",closed
+T517,9876510282,2026-11-19T12:13:00,chat,Marked delivered but package is missing (DB20576),closed
+T518,9876510040,2026-11-19T22:13:00,chat,"Order placed two days ago, when will it ship? (DB20865)",open
+T519,9876510266,2026-11-13T11:40:00,email,Please share delivery ETA for my order (DB20907),open
+T520,9876510061,2026-11-16T12:38:00,chat,Need refund or reship for returned order (DB20962),closed
+T521,9876510128,2026-11-11T07:24:00,whatsapp,"Order placed two days ago, when will it ship? (DB20198)",closed
+T522,9876510066,2026-11-09T18:11:00,email,Marked delivered but package is missing (DB20632),open
+T523,9876510098,2026-11-16T16:15:00,whatsapp,"Received parcel, had a question about invoice (DB20242)",closed
+T524,9876510333,2026-11-29T11:00:00,whatsapp,"Received parcel, had a question about invoice (DB20804)",open
+T525,9876510011,2026-11-18T09:43:00,email,"Status still shows packed, any update? (DB20388)",open
+T526,9876510372,2026-11-18T21:05:00,whatsapp,"Order placed two days ago, when will it ship? (DB20173)",open
+T527,9876510089,2026-11-06T20:15:00,email,"Order placed two days ago, when will it ship? (DB20021)",open
+T528,9876510167,2026-11-29T11:00:00,whatsapp,Why was my order returned to seller? (DB20213),closed
+T529,9876510318,2026-11-10T14:23:00,chat,"Status still shows packed, any update? (DB20983)",open
+T530,9876510145,2026-11-28T11:01:00,whatsapp,"Received parcel, had a question about invoice (DB20893)",open

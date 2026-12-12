@@ -1,0 +1,42 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / JS caches (if used)
+node_modules/
+.next/
+
+# Generated local databases, simulated outbox logs, and initial 120-token backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+support_tool/simulated_sends.jsonl
+results_baseline_initial_120.json
+results_optimized_initial_120.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
